@@ -89,6 +89,28 @@ export const RECIPES: readonly Recipe[] = [
     ],
     finish: 'Warm banana goes jammy against the bitter tahini, honey pools in the gaps, and the salt keeps it from turning cloying.',
   },
+  {
+    id: 'raspberry-balsamic',
+    slice: 'one thick slice of rye bread',
+    pantry: ['cream cheese', 'raspberry jam', 'balsamic vinegar', 'black pepper'],
+    steps: [
+      'Toast the rye bread until crisp, then spread on 2 tbsp cream cheese.',
+      'Stir 1 tsp raspberry jam with 1/4 tsp balsamic vinegar and spoon it in streaks over the cheese.',
+      'Add one small crack of black pepper.',
+    ],
+    finish: 'The vinegar turns the berries bright and tangy; cool cream cheese and warm, crunchy rye make each bite taste like cheesecake with an edge.',
+  },
+  {
+    id: 'sesame-crackle',
+    slice: 'one thick slice of white sandwich bread',
+    pantry: ['salted butter', 'brown sugar', 'sesame seeds', 'ground cinnamon'],
+    steps: [
+      'Toast the white sandwich bread until golden and spread 1 tsp salted butter over it.',
+      'Mix 2 tsp brown sugar with 1 tsp sesame seeds and scatter it evenly on top.',
+      'Put it under a hot grill for 30 to 60 seconds, watching closely until the sugar bubbles; dust with 1/8 tsp ground cinnamon.',
+    ],
+    finish: 'The top sets into a thin caramel crackle, sesame pops, and warm cinnamon rises from the buttery crumb.',
+  },
 ];
 
 /** The gate accepts 1..600 characters of non-blank UTF-8 text. */
