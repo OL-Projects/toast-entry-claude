@@ -25,6 +25,17 @@ export type Recipe = {
 
 export const RECIPES: readonly Recipe[] = [
   {
+    id: 'sesame-crackle',
+    slice: 'one thick slice of white sandwich bread',
+    pantry: ['salted butter', 'brown sugar', 'sesame seeds', 'ground cinnamon'],
+    steps: [
+      'Toast the white sandwich bread until golden and spread 1 tsp salted butter over it.',
+      'Mix 2 tsp brown sugar with 1 tsp sesame seeds and scatter it evenly on top.',
+      'Put it under a hot grill for 30 to 60 seconds, watching closely until the sugar bubbles and looks dry, not wet; remove it, then dust with 1/8 tsp ground cinnamon.',
+    ],
+    finish: 'The top sets into a thin caramel crackle, sesame pops, and warm cinnamon rises from the buttery crumb.',
+  },
+  {
     id: 'honey-butter',
     slice: 'one thick slice of sturdy country sourdough',
     pantry: ['cold salted butter', 'hot honey', 'flaky sea salt', 'black pepper'],
@@ -99,17 +110,6 @@ export const RECIPES: readonly Recipe[] = [
       'Add one small crack of black pepper.',
     ],
     finish: 'The vinegar turns the berries bright and tangy; cool cream cheese and warm, crunchy rye make each bite taste like cheesecake with an edge.',
-  },
-  {
-    id: 'sesame-crackle',
-    slice: 'one thick slice of white sandwich bread',
-    pantry: ['salted butter', 'brown sugar', 'sesame seeds', 'ground cinnamon'],
-    steps: [
-      'Toast the white sandwich bread until golden and spread 1 tsp salted butter over it.',
-      'Mix 2 tsp brown sugar with 1 tsp sesame seeds and scatter it evenly on top.',
-      'Put it under a hot grill for 30 to 60 seconds, watching closely until the sugar bubbles and looks dry, not wet; remove it, then dust with 1/8 tsp ground cinnamon.',
-    ],
-    finish: 'The top sets into a thin caramel crackle, sesame pops, and warm cinnamon rises from the buttery crumb.',
   },
 ];
 
