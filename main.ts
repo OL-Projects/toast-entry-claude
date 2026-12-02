@@ -18,8 +18,6 @@ export function writeEntry(id: string = process.env.ENTRY_RECIPE ?? DEFAULT_RECI
   return text;
 }
 
-const written = writeEntry(
-  process.env.ENTRY_RECIPE ?? DEFAULT_RECIPE,
-  process.env.ENTRY_OUT ?? OUTPUT_PATH,
-);
-console.log(`wrote ${written.length} characters to ${OUTPUT_PATH}`);
+const outputPath = process.env.ENTRY_OUT ?? OUTPUT_PATH;
+const written = writeEntry(process.env.ENTRY_RECIPE ?? DEFAULT_RECIPE, outputPath);
+console.log(`wrote ${written.length} characters to ${outputPath}`);
