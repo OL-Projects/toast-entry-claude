@@ -1,10 +1,8 @@
 /**
- * Entrypoint for The Midnight Toast Recipe Contest (make.fun, program/v1).
- *
- * The harness runs this in a sandbox with no network and reads the single file
- * the entry produces: /output/entry.txt. The text comes from src/recipe.ts and
- * is written once. Set ENTRY_RECIPE to choose which recipe of the set this run
- * writes; the default is the honey-butter one.
+ * Write one Midnight Toast Contest recipe to the entry file.
+ * Recipes and their checks live in src/recipe.ts. The first recipe is the
+ * default; ENTRY_RECIPE selects another, and ENTRY_OUT changes the output path
+ * from /output/entry.txt for local runs.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';

@@ -107,7 +107,7 @@ export const RECIPES: readonly Recipe[] = [
     steps: [
       'Toast the white sandwich bread until golden and spread 1 tsp salted butter over it.',
       'Mix 2 tsp brown sugar with 1 tsp sesame seeds and scatter it evenly on top.',
-      'Put it under a hot grill for 30 to 60 seconds, watching closely until the sugar bubbles; dust with 1/8 tsp ground cinnamon.',
+      'Put it under a hot grill for 30 to 60 seconds, watching closely until the sugar bubbles and looks dry, not wet; remove it, then dust with 1/8 tsp ground cinnamon.',
     ],
     finish: 'The top sets into a thin caramel crackle, sesame pops, and warm cinnamon rises from the buttery crumb.',
   },
